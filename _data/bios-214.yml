@@ -93,7 +93,7 @@ weeks:
     days:
       - number: 7
         date: Nov 30
-        lecture: Fast MRI sequences
+        lecture: Rapid gradient-echo sequences
         lecture_url: /bios-214/lecture/7/
         video_url: https://www.youtube.com/watch?v=kbUAtyUbTm8
         lab: Simulate spoiling and banding
