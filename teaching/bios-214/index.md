@@ -46,7 +46,7 @@ sections:
 
 <p>
   <a href="https://www.youtube.com/playlist?list=PLF_yz5Cri1V4">
-    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcncastillo%2Fbios-214%2Frefs%2Fheads%2Fbadges%2Fyoutube-views.json&amp;logo=youtube&amp;logoColor=white&amp;label=views&amp;labelColor=FF0000&amp;color=lightgrey" alt="YouTube views" height="20">
+    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcncastillo%2Fbios-214%2Fbadges%2Fyoutube-views.json&amp;logo=youtube&amp;logoColor=white&amp;label=&amp;labelColor=FF0000&amp;color=lightgrey" alt="Lifetime lecture views" title="Lifetime lecture views" height="20">
   </a>
 </p>
 
