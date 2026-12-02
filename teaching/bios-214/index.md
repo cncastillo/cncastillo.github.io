@@ -45,12 +45,8 @@ sections:
 <p class="schedule-updated">Last updated: {{ course.last_updated }}</p>
 
 <p>
-  <a href="https://github.com/cncastillo/bios-214">
-    <img src="https://img.shields.io/badge/BIOS%20214-materials-lightgrey?logo=github&amp;logoColor=white&amp;labelColor=181717" alt="Course materials on GitHub" title="Course materials on GitHub" height="20">
-  </a>
-  <a href="https://www.youtube.com/playlist?list=PLF_yz5Cri1V4">
-    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcncastillo%2Fbios-214%2Fbadges%2Fyoutube-views.json&amp;logo=youtube&amp;logoColor=white&amp;label=BIOS%20214&amp;labelColor=FF0000&amp;color=lightgrey" alt="Lifetime lecture views" title="Lifetime lecture views" height="20">
-  </a>
+  <a href="https://github.com/cncastillo/bios-214"><img src="https://img.shields.io/badge/BIOS%20214-materials-lightgrey?logo=github&amp;logoColor=white&amp;labelColor=181717" alt="Course materials on GitHub" title="Course materials on GitHub" height="20"></a>
+  <a href="https://www.youtube.com/playlist?list=PLF_yz5Cri1V4"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcncastillo%2Fbios-214%2Fbadges%2Fyoutube-views.json&amp;logo=youtube&amp;logoColor=white&amp;label=BIOS%20214&amp;labelColor=FF0000&amp;color=lightgrey" alt="Lifetime lecture views" title="Lifetime lecture views" height="20"></a>
 </p>
 
 <p>
