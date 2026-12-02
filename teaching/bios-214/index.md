@@ -44,7 +44,17 @@ sections:
 
 <p class="schedule-updated">Last updated: {{ course.last_updated }}</p>
 
-<p><a href="{{ '/bios-214/lecture/' | relative_url }}">Slides</a> · <a href="{{ '/bios-214/lab/' | relative_url }}">Activities</a></p>
+<p>
+  <a href="https://www.youtube.com/playlist?list=PLF_yz5Cri1V4">
+    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcncastillo%2Fbios-214%2Fbadges%2Fyoutube-views.json&amp;logo=youtube&amp;logoColor=white&amp;label=BIOS%20214&amp;labelColor=FF0000&amp;color=lightgrey" alt="Lifetime lecture views" title="Lifetime lecture views" height="20">
+  </a>
+</p>
+
+<p>
+  <a href="{{ '/bios-214/lecture/' | relative_url }}">Lecture slides</a> ·
+  <a href="https://www.youtube.com/playlist?list=PLF_yz5Cri1V4">Lecture videos</a> ·
+  <a href="{{ '/bios-214/lab/' | relative_url }}">Laboratory activities</a>
+</p>
 
 {% include bios-214-materials.html %}
 
